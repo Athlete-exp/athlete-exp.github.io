@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://athlete-exp.github.io/sitemap.xml

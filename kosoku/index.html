@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>2027年 高速割引の見直し（大型車）</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="description" content="2027年2月4日から変わる高速道路の深夜割引と長距離の割引を、図で短く説明します。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--g:#0b7a4b;--gt:#5fd39b;--lg:#151515;--ink:#f2f2f2;--mute:#b0b0b0;--gray:#3d3d3d;--red:#ff5560;--brand:#e50012;--road:#2a2a2a}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#0b0b0b;color:var(--ink);font:400 17px/1.75 "Noto Sans JP","Hiragino Sans","Yu Gothic",sans-serif;overflow-x:clip}
+h1,h2,h3,p,ul{margin:0}
+h1,h2,h3,b{font-weight:700}
+h1{font-size:clamp(29px,7.4vw,50px);line-height:1.25}
+h2{font-size:clamp(24px,5.6vw,34px);line-height:1.3;margin-bottom:10px}
+h3{font-size:18px;line-height:1.4}
+section,header{padding:clamp(56px,8vw,96px) max(5vw,16px)}
+.in{max-width:880px;margin:0 auto}
+.tint{background:var(--lg)}
+svg{display:block;width:100%;height:auto}
+.nb{display:inline-block}
+header{background:#000;padding-top:40px;padding-bottom:0}
+.sign{background:var(--g);color:#fff;border-radius:16px;padding:8px;max-width:760px;margin:0 auto}
+.sign>div{border:3px solid #fff;border-radius:10px;padding:20px 16px;text-align:center}
+.sign p{font-size:clamp(17px,4.2vw,22px);margin-bottom:6px}
+.posts{display:flex;justify-content:space-between;max-width:560px;margin:0 auto;height:34px;padding:0 40px}
+.posts i{width:12px;background:#8c979b}
+.road{background:var(--road);margin:0 calc(-1*max(5vw,16px));padding:0 16px 16px}
+.road svg{max-width:330px;margin:0 auto;position:relative;top:-22px;margin-bottom:-22px}
+.lane{height:5px;background:repeating-linear-gradient(90deg,#fff 0 38px,transparent 38px 66px)}
+/* 時間の帯 */
+.tl{margin-top:22px}
+.tl h3{margin-bottom:6px}
+.bar{display:flex;height:64px;border-radius:8px;overflow:hidden;text-align:center;font-weight:700;line-height:1.25}
+.bar div{display:flex;align-items:center;justify-content:center;background:var(--gray);font-size:14px}
+.bar .on{background:var(--g);color:#fff;font-size:17px}
+.ax{position:relative;height:28px;font-size:15px;color:var(--mute)}
+.ax span{position:absolute;transform:translateX(-50%);white-space:nowrap}
+.ax span:first-child{transform:none}.ax span:last-child{transform:translateX(-100%)}
+/* 段 */
+.key{display:flex;flex-wrap:wrap;gap:2px 20px;margin-top:14px}.now{color:#b0b0b0}
+.steps{display:flex;gap:3px;align-items:flex-end;margin-top:12px;text-align:center;font-weight:700;line-height:1.25}
+.steps div{flex:2}.steps .s{flex:1}
+.steps b{display:block;font-size:clamp(14px,4vw,20px);margin-bottom:3px}
+.steps i,.steps u{display:flex;align-items:center;justify-content:center;font-style:normal;text-decoration:none;color:#fff}
+.steps i{background:#5c5c5c;font-size:15px}.steps u{background:var(--g);font-size:clamp(15px,4.2vw,20px);border-bottom:2px solid #0b0b0b}
+.yen{background:#1a1a1a;border-radius:12px;padding:16px;margin-top:22px;display:grid;gap:12px}
+.yb{background:repeating-linear-gradient(135deg,#2c2c2c 0 6px,#1a1a1a 6px 12px);border-radius:4px;margin-top:4px}
+.yb i{display:block;background:#5c5c5c;border-radius:4px;padding:5px 10px;font-style:normal;font-weight:700;color:#fff}.yb .g{background:var(--g)}
+.km{display:flex;gap:3px;border-top:4px solid #8a8a8a;font-size:13px;color:var(--mute)}
+.km span{flex:2}.km .s{flex:1}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px;margin-top:20px}
+.flow{display:grid;grid-template-columns:minmax(0,1fr) 32px minmax(0,1fr);align-items:stretch;margin-top:18px}
+.flow>div{background:#222;border-radius:12px;padding:14px;text-align:center;display:grid;align-content:end;gap:4px}
+.flow>i{align-self:center;justify-self:center;border:12px solid transparent;border-left:16px solid var(--gt);border-right:0}
+.num{font-size:clamp(23px,6.6vw,36px);font-weight:700;line-height:1.2;white-space:nowrap}
+.small{font-size:14px;color:var(--mute);line-height:1.6}
+.trips{display:grid;gap:18px;margin-top:18px}
+.dest{font-size:20px;background:#2a2a2a;padding:8px 14px;margin-top:14px}
+.trip{border-bottom:1px solid var(--gray);padding-bottom:18px}
+.ride{display:grid;grid-template-columns:auto minmax(24px,1fr) auto;gap:10px;align-items:center}
+.ride b{display:block;font-size:22px;line-height:1.3}.ride span{font-size:14px;color:var(--mute)}
+.ride i{height:3px;background:#8a8a8a;position:relative}
+.ride i::after{content:"";position:absolute;right:-2px;top:-6px;border:7.5px solid transparent;border-left:11px solid #8a8a8a;border-right:0}
+.ans{font-size:22px;font-weight:700;margin-top:8px}
+.up{color:var(--red)}.dn{color:var(--gt)}
+.pb{display:flex;align-items:center;gap:8px;margin-top:5px;font-size:15px;white-space:nowrap}
+.pb i{height:20px;border-radius:3px;background:#8a8a8a;flex:none}
+.pb.up i{background:var(--red)}.pb.dn i{background:#14935e}
+.do{background:#1a1a1a;border-radius:12px;padding:18px}
+.do ul{padding-left:1.2em;margin-top:8px}.do li{margin-top:6px}
+details{border-top:2px solid var(--gray);padding:6px 0}
+summary{font-weight:700;min-height:44px;padding:8px 0;cursor:pointer}
+summary:focus-visible{outline:3px solid var(--gt)}
+details ul{padding-left:1.2em;font-size:16px}details li{margin:6px 0}
+a{color:var(--gt);overflow-wrap:anywhere}
+.out{font-size:clamp(50px,13vw,104px);font-weight:900;line-height:1.1;color:#0b0b0b;-webkit-text-stroke:3px #fff;paint-order:stroke fill;letter-spacing:.04em;margin-bottom:10px}.tint .out{color:#151515}
+h2::before{content:"";display:block;width:36px;height:4px;background:var(--brand);margin-bottom:12px}
+.do,.yen,.flow>div{border-radius:0}.do{border-top:3px solid var(--gt)}.do.no{border-top-color:var(--brand)}
+</style>
+</head>
+<body>
+
+<header>
+<div class="sign"><div>
+<p>2027年2月4日（木）0時から</p>
+<h1><span class="nb">深夜割引は</span><span class="nb">「夜に走った分</span><span class="nb">だけ」になります</span></h1>
+</div></div>
+<div class="posts"><i></i><i></i></div>
+<div class="road">
+<svg viewBox="0 0 330 112" role="img" aria-label="高速道路を走る大型トラック">
+<rect x="6" y="6" width="222" height="76" rx="4" fill="#f7faf8" stroke="#9aa5a0" stroke-width="2"/>
+<path d="M6 60h222" stroke="#00713d" stroke-width="8"/>
+<path d="M236 82V30q0-8 8-8h44q8 0 11 8l12 30v22z" fill="#00713d"/>
+<path d="M262 32h24q4 0 6 5l8 21h-38z" fill="#cfe6f2"/>
+<rect x="6" y="82" width="306" height="8" fill="#22282a"/>
+<rect x="304" y="70" width="8" height="8" rx="2" fill="#ffe27a"/>
+<g fill="#15191a" stroke="#8c979b" stroke-width="5"><circle cx="50" cy="94" r="13"/><circle cx="84" cy="94" r="13"/><circle cx="272" cy="94" r="13"/></g>
+</svg>
+<div class="lane"></div>
+</div>
+</header>
+
+<section><div class="in">
+<p class="out" aria-hidden="true">深夜割引</p>
+<h2>割引がつくのは、22時〜翌5時に走った分だけ</h2>
+<p>例：20時に乗って、翌朝10時ごろ降りる便</p>
+<div class="tl"><h3>今</h3>
+<div class="bar"><div class="on" style="width:100%">全部の距離が30%引き</div></div>
+<div class="ax"><span style="left:0">20時</span><span style="left:28.6%">0時</span><span style="left:57.1%">4時</span><span style="left:100%">10時</span></div>
+<p class="small">0時〜4時に少しでも走れば、全部が割引でした。</p></div>
+<div class="tl"><h3>2月4日から</h3>
+<div class="bar"><div style="width:14.3%">なし</div><div class="on" style="width:50%">ここだけ<br>30%引き</div><div style="width:35.7%">割引なし</div></div>
+<div class="ax"><span style="left:0">20時</span><span style="left:16%">22時</span><span style="left:64.3%">5時</span><span style="left:100%">10時</span></div></div>
+</div></section>
+
+<section class="tint"><div class="in">
+<p class="out" aria-hidden="true">請求</p>
+<h2>出口の表示が高くても、間違いではありません</h2>
+<p>割引は、あとで会社への請求から引かれます。手続きはいりません。</p>
+<div class="flow">
+<div>
+<svg viewBox="0 0 150 92" role="img" aria-label="料金所"><path d="M8 24h134v12H8z" fill="#00713d"/><path d="M18 36h8v52h-8zM124 36h8v52h-8z" fill="#8c979b"/><rect x="40" y="6" width="70" height="26" rx="4" fill="#15201a"/><text x="75" y="25" text-anchor="middle" font-size="17" font-weight="800" fill="#fff">ETC</text><path d="M26 64h62" stroke="#ff7a6b" stroke-width="6" stroke-dasharray="12 8"/><path d="M0 88h150" stroke="#8a8a8a" stroke-width="6"/></svg>
+<h3>出口の表示</h3><p class="num">26,840円</p><p class="small">割引が入る前</p></div>
+<i></i>
+<div>
+<svg viewBox="0 0 150 92" role="img" aria-label="会社に届く請求書"><path d="M44 4h48l18 18v66H44z" fill="#fff" stroke="#55625b" stroke-width="3"/><path d="M92 4v18h18" fill="none" stroke="#55625b" stroke-width="3"/><text x="77" y="42" text-anchor="middle" font-size="15" font-weight="800" fill="#15201a">請求書</text><path d="M56 54h42M56 64h42" stroke="#c9d0cc" stroke-width="4"/><path d="M56 76h42" stroke="#00713d" stroke-width="6"/></svg>
+<h3>会社への請求</h3><p class="num dn">22,770円</p><p class="small">割引が入ったあと</p></div>
+</div>
+<p class="small" style="margin-top:10px">900km・20時に乗る便の目安</p>
+</div></section>
+
+<section><div class="in">
+<p class="out" aria-hidden="true">長距離</p>
+<h2><span class="nb">長距離の割引は、</span><span class="nb">今もついています</span></h2>
+<p>新しくできる割引ではありません。400kmを超えた分に、少し上乗せされるだけです。</p>
+<p class="key"><b class="now">灰色：今もついている割引</b><b class="dn">緑：2月4日から増える分</b></p>
+<div class="steps" role="img" aria-label="距離ごとの割引率。100kmまで0%、200kmまで25%、400kmまで30%は今と同じ。600kmまでは今の30%に10%、800kmまでは15%、800kmを超えた分は20%が上乗せされる">
+<div class="s"><b>0%</b><i style="height:4px"></i></div>
+<div class="s"><b>25%</b><i style="height:110px"></i></div>
+<div><b>30%</b><i style="height:132px">今<br>30%</i></div>
+<div><b>40%</b><u style="height:44px">＋10%</u><i style="height:132px">今<br>30%</i></div>
+<div><b>45%</b><u style="height:66px">＋15%</u><i style="height:132px">今<br>30%</i></div>
+<div><b>50%</b><u style="height:88px">＋20%</u><i style="height:132px">今<br>30%</i></div></div>
+<div class="km"><span class="s">0km</span><span class="s">100</span><span>200</span><span>400</span><span>600</span><span>800km〜</span></div>
+<p class="small" style="margin-top:10px">割引率は、その区間を走った分だけにつきます。50%引きになるのは800kmを超えた分だけで、全部が半額になるわけではありません。</p>
+<div class="yen">
+<h3>900km走ると、いくら引かれる？（昼だけ走る便）</h3>
+<div><p>長距離の割引がなかったら</p><div class="yb"><i style="width:100%">40,460円</i></div></div>
+<div><p>今 <b>すでに10,500円引き（約26%）</b></p><div class="yb"><i style="width:74.05%">29,960円</i></div></div>
+<div><p>2月4日から <b class="dn">さらに3,120円引き（＋約8%）</b></p><div class="yb"><i class="g" style="width:66.34%">26,840円</i></div></div>
+</div>
+<p style="margin-top:18px"><b>途中で降りると、0kmから数え直し。</b><br>長い便は、通しで乗るほうが割引が大きくなります。</p>
+</div></section>
+
+<section class="tint"><div class="in">
+<p class="out" aria-hidden="true">料金</p>
+<h2>夜をまたぐ便は、高くなることが多い</h2>
+<p>仙台で高速に乗る時刻によって、料金がどう変わるかの目安です（大型車）。</p>
+<div class="trips" id="trips"></div>
+</div></section>
+
+<section><div class="in">
+<p class="out" aria-hidden="true">お願い</p>
+<h2><span class="nb">ドライバーの</span><span class="nb">みなさんへのお願い</span></h2>
+<div class="two" style="margin-top:8px">
+<div class="do" style="background:#10291f"><h3 class="dn">○ お願いしたいこと</h3><ul><li>ETCカードは、入口から出口まで挿したまま</li><li>休憩と安全運転を、割引より優先</li></ul></div>
+<div class="do no" style="background:#2b1416"><h3 class="up">× もう必要ないこと</h3><ul><li>料金所の手前での0時待ち</li><li>4時前の駆け込み</li><li>急いで距離をかせぐこと（割引の対象は1時間90kmまで）</li></ul></div>
+</div>
+</div></section>
+
+<section style="padding-top:0"><div class="in">
+<details><summary>くわしい決まり</summary><ul>
+<li>2月4日0時より前に乗れば今のルール、0時以降に乗れば新しいルールです。</li>
+<li>長距離の割引は、昼も夜もつきます。首都高など、NEXCO以外の道路の距離は数えません。</li>
+<li>夜の割引の対象距離には上限があります。大型車は1時間90kmで、4時間を超えると休憩30分を引いて計算します。</li>
+<li>22時台に降りる便は、22時台に走った分が20%引きです（5年程度）。</li>
+<li>1,000kmを超える便は、22時〜翌5時を少しでも走れば、1,000kmを超えた分も割引の対象になります（5年程度）。</li>
+<li>「5年程度」がいつ終わるかは未確定です。</li>
+</ul></details>
+<details><summary>金額の出し方と出典</summary><ul>
+<li>金額は目安です。1kmあたり24.6円と1回150円をもとに、大型車（普通車の1.65倍）、税込で計算しました。都市近郊の割増、首都高、大口・多頻度割引は入れていません。特大車はもっと高くなります。</li>
+<li>仙台から首都圏は350km、関西は900kmとして計算しました。</li>
+<li><a href="https://www.c-nexco.co.jp/corporate/pressroom/news_release/6729.html">NEXCO中日本の発表（2026年12月4日）</a></li>
+<li><a href="https://www.e-nexco.co.jp/pressroom/head_office/2024/0712/00013923.html">NEXCO東日本の発表（2024年7月12日）</a></li>
+<li><a href="https://kurudora.net/shinya-waribiki-minaoshi/">くるどらネットの解説記事</a></li>
+</ul></details>
+<p class="small" style="margin-top:12px">2026年12月15日時点の内容です。</p>
+</div></section>
+
+<script>
+{
+const G=[['仙台 → 首都圏（約350km）',[
+['19:00','23:30ごろ',12770,11500,'今は0時前に降りるので割引なし。これからは22時以降に走った分が割引になります。'],
+['21:00','翌1:30ごろ',8940,9790,'今は0時を過ぎるので全部が割引。これからは22時より前に走った分が割引なしになります。']]],
+['仙台 → 関西（約900km）',[
+['20:00','翌朝10:00ごろ',20970,22770,'今は全部が割引。これからは22時より前と、5時より後に走った分が割引なしになります。'],
+['朝3:50','17:40ごろ',20970,26160,'今は4時前に乗れば全部が割引。これからは5時までに走った分だけになります。'],
+['朝6:00','20:00ごろ',29960,26840,'夜に走らないので、深夜割引は今もこれからもなし。長距離の割引が増えた分だけ安くなります。']]]];
+const y=n=>n.toLocaleString('ja-JP')+'円';
+document.getElementById('trips').innerHTML=G.map(([d,t])=>`<h3 class="dest">${d}</h3>`+t.map(([on,off,a,b,w])=>{const c=b>a?'up':'dn';
+return `<div class="trip"><div class="ride"><div><span>高速に乗る</span><b>${on}</b></div><i></i><div><span>降りる</span><b>${off}</b></div></div>
+<p class="ans ${c}">今より${y(Math.abs(b-a))} ${b>a?'高くなる':'安くなる'}</p>
+<div class="pb"><i style="width:${a/30000*46}%"></i>今 ${y(a)}</div><div class="pb ${c}"><i style="width:${b/30000*46}%"></i>2月4日から ${y(b)}</div>
+<p class="small" style="margin-top:8px">${w}</p></div>`}).join('')).join('');
+}
+</script>
+</body>
+</html>

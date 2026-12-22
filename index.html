@@ -122,6 +122,17 @@
   .card h3{font-size:20px;margin:6px 0 12px}
   .card p{color:#ccc;font-size:15px}
 
+  /* 庫内作業 */
+  .pick{display:grid;grid-template-columns:1.4fr 1fr;gap:48px;align-items:center;margin-bottom:48px}
+  .bc{width:100%;max-width:380px;height:auto;display:block;justify-self:center}
+  .bc .tag{fill:#f4f4f4}
+  .bc .bars{fill:#111}
+  .bc text{fill:#111;font-family:"Raleway",sans-serif;font-weight:700;font-size:19px;letter-spacing:.18em}
+  .bc .scan{stroke:var(--red);stroke-width:3;animation:scan 2.8s ease-in-out infinite alternate}
+  @keyframes scan{from{transform:translateY(-38px)}to{transform:translateY(38px)}}
+  @media (prefers-reduced-motion:reduce){.bc .scan{animation:none}}
+  @media (max-width:820px){.pick{grid-template-columns:1fr;gap:32px;margin-bottom:36px}.bc{max-width:280px}}
+
   /* 全国の拠点 */
   .net{display:grid;grid-template-columns:1fr 1.35fr;gap:48px;align-items:center}
   .net-catch{font-size:clamp(24px,3vw,38px);font-weight:700;line-height:1.4;margin-bottom:18px}
@@ -276,6 +287,44 @@
       </div>
     </div>
   </section>
+
+  <!-- PICKING ここから -->
+  <section id="picking">
+    <div class="head">
+      <span class="en">Picking</span>
+      <h2>細かな庫内作業</h2>
+    </div>
+    <div class="pick">
+      <div>
+        <p class="net-catch"><span>細かい荷物も、</span><span>正確に。</span></p>
+        <p class="lead">多品種・小ロットのSKUを扱ってきた経験があります。バーコードがあれば、読み取りながら1点ずつ正確にピッキング。なければ、バーコードの作成からお手伝いします。</p>
+      </div>
+      <svg class="bc" viewBox="0 0 254 160" aria-hidden="true">
+        <rect class="tag" x="1" y="1" width="252" height="158" rx="6"/>
+        <g class="bars"><rect x="20" y="24" width="3" height="92"/><rect x="26" y="24" width="2" height="92"/><rect x="33" y="24" width="5" height="92"/><rect x="40" y="24" width="2" height="92"/><rect x="46" y="24" width="2" height="92"/><rect x="51" y="24" width="6" height="92"/><rect x="62" y="24" width="3" height="92"/><rect x="67" y="24" width="2" height="92"/><rect x="73" y="24" width="4" height="92"/><rect x="80" y="24" width="2" height="92"/><rect x="87" y="24" width="7" height="92"/><rect x="96" y="24" width="2" height="92"/><rect x="102" y="24" width="3" height="92"/><rect x="108" y="24" width="5" height="92"/><rect x="118" y="24" width="2" height="92"/><rect x="122" y="24" width="2" height="92"/><rect x="128" y="24" width="4" height="92"/><rect x="135" y="24" width="6" height="92"/><rect x="146" y="24" width="2" height="92"/><rect x="150" y="24" width="3" height="92"/><rect x="157" y="24" width="2" height="92"/><rect x="162" y="24" width="5" height="92"/><rect x="172" y="24" width="3" height="92"/><rect x="177" y="24" width="2" height="92"/><rect x="183" y="24" width="6" height="92"/><rect x="192" y="24" width="2" height="92"/><rect x="199" y="24" width="4" height="92"/><rect x="205" y="24" width="2" height="92"/><rect x="211" y="24" width="3" height="92"/><rect x="217" y="24" width="5" height="92"/><rect x="227" y="24" width="2" height="92"/><rect x="231" y="24" width="3" height="92"/></g>
+        <text x="127" y="143" text-anchor="middle">A-01-03</text>
+        <path class="scan" d="M6 70H248"/>
+      </svg>
+    </div>
+    <div class="svc">
+      <div class="card">
+        <div class="num">01</div>
+        <h3>バーコード作成</h3>
+        <p>コードのない商品にも、ラベルを作って貼り付けます。</p>
+      </div>
+      <div class="card">
+        <div class="num">02</div>
+        <h3>ロケーション設定</h3>
+        <p>棚番を決めて、どこに何があるかを見える形にします。</p>
+      </div>
+      <div class="card">
+        <div class="num">03</div>
+        <h3>ピッキング・仕分け</h3>
+        <p>品番ごと、納品先ごとに細かく対応します。</p>
+      </div>
+    </div>
+  </section>
+  <!-- PICKING ここまで -->
 
   <!-- NETWORK ここから -->
   <section id="network">
